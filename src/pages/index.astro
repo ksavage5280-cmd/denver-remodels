@@ -1,4 +1,6 @@
 ---
+import '../styles/global.css';
+
 const business = {
   name: "Denver Remodels",
   phone: "+17208002925",
@@ -15,9 +17,10 @@ const business = {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{business.name} | General Contractors</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style is:global>
         body { font-family: 'Inter', sans-serif; }
         .gradient-text { background: linear-gradient(135deg, #1e3a5f 0%, #f97316 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
         .animate-fade-in { animation: fadeIn 0.8s ease-out; }
